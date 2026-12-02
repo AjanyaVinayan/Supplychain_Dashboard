@@ -90,9 +90,9 @@ SupplyChain360-Supply-Chain-Analytics/
 
 **Dataset:** Brazilian E-Commerce Public Dataset by Olist
 
-Source: [Kaggle – Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+**Source:** [Kaggle – Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
-The dataset contains information about orders, customers, sellers, products, payments, reviews, and geolocation.
+The original dataset is available through the Kaggle link above. It contains information about orders, customers, sellers, products, payments, reviews, and geolocation.
 
 ## 💡 Business Recommendations
 
